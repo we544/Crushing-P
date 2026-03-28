@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crashing Pilots Elite</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="auth">
+    <h2>Login</h2>
+    <input id="username" placeholder="Username">
+    <input id="password" type="password" placeholder="Password">
+    <button onclick="loginUser()">Login</button>
+    <button onclick="registerUser()">Register</button>
+</div>
+
+<div id="gameUI" style="display:none;">
+    <h2>✈️ Crashing Pilots</h2>
+    <div id="hud">
+        <span id="score">Score: 0</span>
+        <span id="coins">Coins: 0</span>
+    </div>
+    <canvas id="game" width="360" height="540"></canvas>
+    <button onclick="upgrade()">Upgrade Gun</button>
+    <h3>Leaderboard</h3>
+    <ul id="leaderboard"></ul>
+</div>
+
+<script src="api.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
